@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <!-- BARIS 1: TANGGAL+KET & NOMINAL -->
+    <TableRow
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="#FFFFFF">
+
+        <!-- Kolom Tanggal & Ket (Tumpuk Vertikal) -->
+        <LinearLayout
+            android:layout_width="60dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:orientation="vertical"
+            android:padding="5dp">
+
+            <TextView
+                android:id="@+id/tvRowTgl"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="00"
+                android:textColor="#4A148C"
+                android:textSize="12sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvRowKet"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:text="-"
+                android:textColor="#666666"
+                android:textSize="9sp" />
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvRowPagi"
+            android:layout_width="80dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_cell"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="0"
+            android:textColor="#333333"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvRowSiang"
+            android:layout_width="80dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_cell"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="0"
+            android:textColor="#333333"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvRowSore"
+            android:layout_width="80dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_cell"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="0"
+            android:textColor="#333333"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvRowMalem"
+            android:layout_width="80dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_cell"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="0"
+            android:textColor="#333333"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvRowBensin"
+            android:layout_width="80dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_cell"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="0"
+            android:textColor="#333333"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvRowLain"
+            android:layout_width="80dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_cell"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="0"
+            android:textColor="#333333"
+            android:textSize="12sp" />
+
+        <TextView
+            android:id="@+id/tvRowTotal"
+            android:layout_width="100dp"
+            android:layout_height="match_parent"
+            android:background="@drawable/bg_cell"
+            android:gravity="center"
+            android:padding="10dp"
+            android:text="0"
+            android:textColor="#2E7D32"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <!-- Kolom Ket yang di ujung kanan sudah dihapus -->
+    </TableRow>
+
+    <!-- BARIS 2: NAMA BARANG -->
+    <TableRow
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="#F9F9F9">
+
+        <View
+            android:layout_width="60dp"
+            android:layout_height="1dp" />
+
+        <TextView
+            android:id="@+id/tvRowBarangPagi"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_cell"
+            android:gravity="center"
+            android:padding="4dp"
+            android:text="-"
+            android:textColor="#999999"
+            android:textSize="10sp" />
+
+        <TextView
+            android:id="@+id/tvRowBarangSiang"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_cell"
+            android:gravity="center"
+            android:padding="4dp"
+            android:text="-"
+            android:textColor="#999999"
+            android:textSize="10sp" />
+
+        <TextView
+            android:id="@+id/tvRowBarangSore"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_cell"
+            android:gravity="center"
+            android:padding="4dp"
+            android:text="-"
+            android:textColor="#999999"
+            android:textSize="10sp" />
+
+        <TextView
+            android:id="@+id/tvRowBarangMalem"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_cell"
+            android:gravity="center"
+            android:padding="4dp"
+            android:text="-"
+            android:textColor="#999999"
+            android:textSize="10sp" />
+
+        <TextView
+            android:id="@+id/tvRowBarangBensin"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_cell"
+            android:gravity="center"
+            android:padding="4dp"
+            android:text="-"
+            android:textColor="#999999"
+            android:textSize="10sp" />
+
+        <TextView
+            android:id="@+id/tvRowBarangLain"
+            android:layout_width="80dp"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_cell"
+            android:gravity="center"
+            android:padding="4dp"
+            android:text="-"
+            android:textColor="#999999"
+            android:textSize="10sp" />
+
+        <View android:layout_width="100dp" android:layout_height="1dp" />
+    </TableRow>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#DDDDDD" />
+
+</LinearLayout>

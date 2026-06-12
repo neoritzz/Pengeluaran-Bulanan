@@ -1,0 +1,13 @@
+<resources>
+    <!-- Nama harus sama dengan yang di Manifest: Theme.NabungKuy -->
+    <style name="Theme.NabungKuy" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Warna utama aplikasi -->
+        <item name="colorPrimary">#1976D2</item>
+        <item name="colorPrimaryDark">#1565C0</item>
+        <item name="colorAccent">#2E7D32</item>
+
+        <!-- Tambahkan ini untuk memastikan kompatibilitas -->
+        <item name="windowNoTitle">true</item>
+        <item name="windowActionBar">false</item>
+    </style>
+</resources>

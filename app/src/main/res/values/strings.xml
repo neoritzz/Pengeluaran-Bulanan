@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Pengeluaran</string>
+    <string name="open">Buka</string>
+    <string name="close">Tutup</string>
+    <string name="default_web_client_id">
+        358707346256-fq22nbgi71c5t7l5cqq9k3ccq57picgc.apps.googleusercontent.com</string>
+    <string name="facebook_app_id">1262396982716518</string>
+    <string name="facebook_client_token">804af4a814c74eec0e18cae2db194d00</string>
+</resources>

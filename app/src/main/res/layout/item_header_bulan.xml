@@ -1,0 +1,10 @@
+<TextView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/tvHeaderBulan"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:padding="10dp"
+    android:text="APRIL 2026"
+    android:textStyle="bold"
+    android:textColor="#4A148C"
+    android:textSize="14sp"
+    android:background="#EDE7F6"/>

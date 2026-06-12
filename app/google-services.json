@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "358707346256",
+    "firebase_url": "https://nabung-kuy-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "nabung-kuy",
+    "storage_bucket": "nabung-kuy.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:358707346256:android:2c241ba55ad500ceed4a55",
+        "android_client_info": {
+          "package_name": "com.example.nabungkuy"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "358707346256-fq22nbgi71c5t7l5cqq9k3ccq57picgc.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.nabungkuy",
+            "certificate_hash": "3da1a5149f4851bde0861dcb87c83d7ff548c262"
+          }
+        },
+        {
+          "client_id": "358707346256-14bdsasmed50qt6ufp45l83a1hlen426.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAg16nrZg0mk2Ougao_hsD8CniTnzuT-ng"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "358707346256-14bdsasmed50qt6ufp45l83a1hlen426.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
